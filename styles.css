@@ -458,7 +458,8 @@ html { scroll-padding-top: 96px; }
 .menu nav { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); padding: 8px 24px 24px; display: grid; }
 .menu nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 1.08rem; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .menu nav a.btn { color: #fff; border: 0; margin-top: 18px; justify-content: center; }
-@media (max-width: 1020px) { .nav-links { display: none; } .menu { display: block; } }
+.nav-links > a, .nav-links .drop > a { white-space: nowrap; }
+@media (max-width: 1080px) { .nav-links { display: none; } .menu { display: block; } }
 @media (max-width: 640px) { .util span { display: none; } .util .wrap { justify-content: space-between; gap: 12px; } }
 
 /* Footer */

@@ -15,12 +15,13 @@
       if (document.activeElement !== seek || !audio.paused) seek.value = t;
       seek.setAttribute("aria-valuetext", clock(t) + " of " + clock(C.dur));
       time.textContent = clock(t) + " / " + clock(C.dur);
-      line.className = "call-line" + (now && now.who === "a" ? " a" : "");
-      line.innerHTML = ""; var b = document.createElement("b"), s = document.createElement("span");
+      var b = document.createElement("b"), s = document.createElement("span");
       if (audio.ended) { b.textContent = "Result"; s.textContent = C.out; }
       else if (now && t > 0) { b.textContent = name(now); s.textContent = now.text; }
       else { b.textContent = "Press play"; s.textContent = "Listen to the call and follow the words here."; }
-      line.appendChild(b); line.appendChild(s);
+      if (line.textContent === b.textContent + s.textContent) return; // same words: leave them on screen
+      line.className = "call-line" + (now && now.who === "a" ? " a" : "");
+      line.innerHTML = ""; line.appendChild(b); line.appendChild(s);
     }
     function load(k) {
       key = k; C = CALLS[k]; audio.pause(); audio.src = box.dataset.player + "call-" + k + ".mp3"; who.textContent = C.who; seek.max = C.dur; bars.innerHTML = "";
