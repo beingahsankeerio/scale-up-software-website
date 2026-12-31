@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Illustration of a calculator beside a ringing phone and a break-even line crossing a monthly cost bar">
+<rect width="1200" height="630" fill="#EAF2FE"/>
+<circle cx="105" cy="85" r="130" fill="#D3E4FD"/><circle cx="1100" cy="560" r="150" fill="#D3E4FD"/>
+<rect x="90" y="90" width="440" height="450" rx="28" fill="#FFFFFF"/>
+<rect x="90" y="90" width="440" height="70" rx="28" fill="#0A66E8"/>
+<circle cx="310" cy="330" r="130" fill="#EAF2FE" stroke="#083B7A" stroke-width="14"/>
+<path d="M310 330 L310 240 M310 330 L385 365" stroke="#0A66E8" stroke-width="16" stroke-linecap="round"/>
+<circle cx="310" cy="330" r="16" fill="#083B7A"/>
+<circle cx="430" cy="465" r="42" fill="#083B7A"/>
+<path d="M413 441 c-4 24 20 50 45 55 l10-15 -23-13 -10 10 c-8-6-14-13-18-21 l10-8 -13-22 z" fill="#FFFFFF"/>
+<rect x="610" y="90" width="500" height="450" rx="28" fill="#FFFFFF"/>
+<rect x="610" y="90" width="500" height="70" rx="28" fill="#083B7A"/>
+<rect x="680" y="390" width="90" height="100" rx="12" fill="#0A66E8"/>
+<rect x="815" y="310" width="90" height="180" rx="12" fill="#083B7A"/>
+<rect x="950" y="215" width="90" height="275" rx="12" fill="#0A66E8"/>
+<text x="725" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#083B7A">£99</text>
+<text x="860" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#083B7A">£199</text>
+<text x="995" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#083B7A">£349</text>
+<rect x="660" y="490" width="400" height="8" rx="4" fill="#D3E4FD"/>
+</svg>
