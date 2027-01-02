@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Illustration of a phone beside a checklist with tick marks, showing questions to ask in an AI receptionist demo">
+<rect width="1200" height="630" fill="#EAF2FE"/>
+<circle cx="105" cy="85" r="130" fill="#D3E4FD"/><circle cx="1100" cy="560" r="150" fill="#D3E4FD"/>
+<rect x="90" y="90" width="440" height="450" rx="28" fill="#FFFFFF"/>
+<rect x="90" y="90" width="440" height="70" rx="28" fill="#0A66E8"/>
+<circle cx="310" cy="330" r="130" fill="#EAF2FE" stroke="#083B7A" stroke-width="14"/>
+<rect x="270" y="255" width="28" height="150" rx="12" fill="#0A66E8"/>
+<rect x="322" y="255" width="28" height="150" rx="12" fill="#0A66E8"/>
+<rect x="610" y="90" width="500" height="450" rx="28" fill="#FFFFFF"/>
+<rect x="610" y="90" width="500" height="70" rx="28" fill="#083B7A"/>
+<g stroke="#083B7A" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M685 235 l22 22 l42 -48"/><path d="M685 335 l22 22 l42 -48"/>
+</g>
+<g stroke="#083B7A" stroke-width="10" stroke-linecap="round" fill="none"><path d="M685 435 l22 22 l42 -48"/></g>
+<rect x="790" y="222" width="250" height="22" rx="11" fill="#D3E4FD"/>
+<rect x="790" y="322" width="250" height="22" rx="11" fill="#D3E4FD"/>
+<rect x="790" y="422" width="250" height="22" rx="11" fill="#D3E4FD"/>
+</svg>
